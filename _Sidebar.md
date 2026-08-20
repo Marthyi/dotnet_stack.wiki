@@ -1,1 +1,7 @@
-home
+# Project Structure
+- [.editorconfig](editorconfig)
+- [.gitignore](gitignore)
+- [{Application name}.slnx](Dotnet_solution)
+- [Directory.Build.props](DirectoryBuildprops)
+- [Directory.Packages.props](DirectoryBuildprops)
+- [nuget.config](nugetconfig)
