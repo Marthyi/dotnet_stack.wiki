@@ -11,7 +11,7 @@
 📄nuget.config
 ```
 
-- [.editorconfig](editorconfig.md)
+- [.editorconfig](wiki/editorconfig.md)
 - [.gitignore](gitignore.md)
 - [{Application name}.slnx](Dotnet_solution.md)
 - [Directory.Build.props](DirectoryBuildprops.md)
