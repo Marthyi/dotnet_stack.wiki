@@ -7,4 +7,4 @@
 - [nuget.config](nugetconfig)
 
 # Application
-- [Open Telemetry](OpenTelemetry)
+- [OpenTelemetry & Logging](OpenTelemetry)
