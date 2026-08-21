@@ -1,3 +1,5 @@
+# Ajout de OpenTelemetry
+
 Ajouter les packages nugets
 ```batch
 Install-Package OpenTelemetry.Extensions.Hosting
@@ -78,12 +80,31 @@ Se rendre sur le dashboard http://localhost:18888/login?t=9fee4188b07xxxxxxxxxxx
 <img width="1000" alt="image" src="https://github.com/user-attachments/assets/9a29dc1b-95b7-4d31-b1a6-be1fc18a1a88" />
 
 
+# Logging
+- Avec OpenTelemetry, on peut se demander si il est encore nécessaire d'autre chose comme Serilog.
 
+Pour des logs haute performances depuis .NET 6, il est possible de déclarer des **Messages** via attributs
+```csharp
+internal static partial class Log
+{
+    [LoggerMessage(
+        EventId = 0,
+        Level = LogLevel.Information,
+        Message = "Hello from middleware")]
+    public static partial void Hello(this ILogger logger);
 
-
-
-
-
+    [LoggerMessage(
+        EventId = 0,
+        Level = LogLevel.Information,
+        Message = "il est {hours} heures et {minutes} minutes")]
+    public static partial void Hello(this ILogger logger, int hours, int minutes);
+}
+```
+Appel du logger
+```csharp
+ logger.Hello();
+ logger.Hello(DateTime.Now.Hour, DateTime.Now.Minute);
+```
 
 
 
@@ -96,3 +117,4 @@ Se rendre sur le dashboard http://localhost:18888/login?t=9fee4188b07xxxxxxxxxxx
 # Références:
 - https://milanjovanovic.tech/blog/monitoring-dotnet-applications-with-opentelemetry-and-grafana
 - https://milanjovanovic.tech/blog/standalone-aspire-dashboard-setup-for-distributed-dotnet-applications
+- https://learn.microsoft.com/fr-fr/dotnet/core/extensions/logging/source-generation
