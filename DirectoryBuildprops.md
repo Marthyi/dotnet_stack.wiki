@@ -26,5 +26,7 @@
 ### AccelerateBuildsInVisualStudio
 https://devblogs.microsoft.com/visualstudio/vs-toolbox-accelerate-your-builds-of-sdk-style-net-projects/
 
+AccelerateBuildsInVisualStudio permet à Visual Studio d’éviter certains builds de projets SDK-style jugés inutiles, en déterminant plus rapidement si un projet est déjà à jour. Cela accélère surtout les builds de solutions avec de nombreux projets, sans modifier le comportement de dotnet build ou de MSBuild lancé en dehors de Visual Studio.
+
 ### AnalysisLevel
 https://learn.microsoft.com/en-us/dotnet/core/project-sdk/msbuild-props#analysismode
