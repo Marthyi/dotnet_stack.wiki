@@ -20,3 +20,8 @@
     </ItemGroup>
 </Project>
 ```
+
+---
+# References
+- https://learn.microsoft.com/fr-fr/nuget/consume-packages/central-package-management
+
